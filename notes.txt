@@ -30,3 +30,10 @@ Kako bih formulisao kostur rada:
 40 Inverzna kinematika
 	Analiticki pristup
 	Numeric pristup
+	
+	~~~~~~~~~~~~~~~~~~~~~~~~~
+	KOD:
+	Modern Robotics kod
+	URDF za ROS kod
+	Peter corke robotics-toolbox-python
+	Mozda neke python biblioteke
