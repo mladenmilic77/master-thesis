@@ -3,9 +3,8 @@ from math import isfinite
 
 from .joint import Joint
 
-dataclass(frozen=True)
 
-
+@dataclass(frozen=True)
 class Pose:
     """Fixed translation and orientation relative to a reference frame.
 

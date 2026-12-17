@@ -85,14 +85,14 @@ class Joint:
 
     def is_position_within_limits(self, position: float) -> bool:
         """Check if a given position is within the joint's limits."""
-        if self.position_limits is None:
-            return True  # No limits defined
-
         if not self.is_movable:
             raise ValueError("Cannot check position limits for a fixed joint.")
 
         if not isfinite(position):
-            return False
-        
+            return False    
+
+        if self.position_limits is None:
+            return True  # No limits defined
+
         lower, upper = self.position_limits
         return lower <= position <= upper

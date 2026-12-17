@@ -37,3 +37,20 @@ Kako bih formulisao kostur rada:
 	URDF za ROS kod
 	Peter corke robotics-toolbox-python
 	Mozda neke python biblioteke
+
+	~~~~~~~~~~~~~~~~~~~~~~~~~
+	2. Development roadmap
+1	Joint class	Implemented
+2	Link and Pose classes Implemented
+3	Spatial transformations	Next
+4	Robot class	Pending
+5	Forward kinematics	Pending
+6	Jacobian calculation	Pending
+7	URDF importer	Pending
+8	Numerical validation	Pending
+9	Classical IK — DLS	Pending
+10	Visualization	Pending
+11	Benchmarking and dataset generation	Pending
+12	Neural network IK	Pending
+13	Hybrid NN–DLS	Pending
+14	Kinematic constraint optimization	Pending
