@@ -43,7 +43,7 @@ Kako bih formulisao kostur rada:
 1	Joint class	Implemented
 2	Link and Pose classes Implemented
 3	Spatial transformations	Next
-4	Robot class	Pending
+4	Robot class	Implemented
 5	Forward kinematics	Pending
 6	Jacobian calculation	Pending
 7	URDF importer	Pending
