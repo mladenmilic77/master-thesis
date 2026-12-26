@@ -74,7 +74,7 @@ class Robot:
 
             joint_map[joint.name] = joint
             parent_joint[joint.child] = joint
-            children[joint.parent].append(joint.child)
+            children[joint.parent].append(joint)
 
         # Identify the root link (the one without a parent joint).
         roots = [name for name in link_map if name not in parent_joint]
