@@ -42,7 +42,7 @@ Kako bih formulisao kostur rada:
 	2. Development roadmap
 1	Joint class	Implemented
 2	Link and Pose classes Implemented
-3	Spatial transformations	Next
+3	Spatial transformations	Implemented
 4	Robot class	Implemented
 5	Forward kinematics	Pending
 6	Jacobian calculation	Pending
