@@ -3,10 +3,10 @@
 from collections.abc import Sequence
 
 import numpy as np
+from models.joint import Joint
+from models.robot import Robot
 from numpy.typing import NDArray
 
-from ..models.joint import Joint
-from ..models.robot import Robot
 from .joint_transform import (
     joint_motion_transform,
     joint_origin_transform,

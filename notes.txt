@@ -44,8 +44,8 @@ Kako bih formulisao kostur rada:
 2	Link and Pose classes Implemented
 3	Spatial transformations	Implemented
 4	Robot class	Implemented
-5	Forward kinematics	Pending
-6	Jacobian calculation	Pending
+5	Forward kinematics	Implemented
+6	Jacobian calculation	Implemented
 7	URDF importer	Pending
 8	Numerical validation	Pending
 9	Classical IK — DLS	Pending

@@ -111,7 +111,7 @@ def homogeneous_transform(R: ArrayLike, p: ArrayLike) -> NDArray[np.float64]:
     T[:3, 3] = _vector3(p)
     return T
 
-def transfrom_from_xyz_rpy(xyz: ArrayLike, rpy: ArrayLike) -> NDArray[np.float64]:
+def transform_from_xyz_rpy(xyz: ArrayLike, rpy: ArrayLike) -> NDArray[np.float64]:
     """Construct a fixed transform from URDF-style xyz and rpy."""
     return homogeneous_transform(rotation_rpy(*_vector3(rpy)), _vector3(xyz))
 
